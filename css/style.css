@@ -1,0 +1,179 @@
+/* Set A4 size */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+@page {
+	size: A4;
+	margin: 0;
+}
+
+/* Set content to fill the entire A4 page */
+html,
+body {
+	height: 210mm;
+	width: 297mm;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-family: Arial, sans-serif;
+}
+
+/* Style content with shaded background */
+.content {
+	height: 210mm;
+	width: 297mm;
+	padding: 10px;
+	box-sizing: border-box;
+	background-color: #101038;
+}
+.inner-content {
+	height: 204mm;
+	width: 291mm;
+	padding: 15px;
+	box-sizing: border-box;
+	background-color: lawngreen;
+	/*background: linear-gradient(to top, red, blue), linear-gradient(to right, #5500ff, #00ff55);*/
+	background: linear-gradient(144deg, rgba(66,223,2,1) 0%, rgba(1,15,71,1) 50%, rgba(66,223,2,1) 100%);
+}
+.inner-box {
+	height: 165mm;
+	width: 282mm;
+	padding: 10px;
+	margin-top: 70px;
+	box-sizing: border-box;
+	background-color: #f0ecd1;
+}
+.parallelogram
+{
+    color:white;
+    text-align: center;
+    width: 450px;
+	height: 125px;
+    transform: skew(14deg);
+    padding: 10px;
+    float: right;
+    position: absolute;
+    padding-top: 25px;
+}
+.parallelogram p
+{
+    transform: skew(-14deg);
+    font-size: 17px;
+}
+.parallelogram p b
+{
+    font-size: 30px;
+}
+.contact-whatsapp {
+	background: gold;
+	top: 20px;
+	left: 525px;
+	width: 385px;
+	height: 93px;
+	color: black;
+	padding-top: 31px;
+}
+.web-design {
+	background: red;
+	top: 113px;
+	left: 499px;
+}
+.soft-dev {
+	background: black;
+	top: 265px;
+	left: 535px;
+}
+.android-ios {
+	background: green;
+	top: 419px;
+	left: 572px;
+}
+.industry-services {
+	background: #101038;
+	top: 570px;
+	left: 609px;
+}
+.dnyadeep-title {
+    position: absolute;
+    top: 35px;
+    font-size: 35px;
+    font-weight: bold;
+    left: 35px;
+    -webkit-text-stroke-width: 1px;
+		-webkit-text-stroke-color: white;
+}
+.dnyadeep-title span {
+
+}
+.red-text {
+	color: red;
+}
+.blue-text {
+	color: #101038;
+}
+.green-text {
+	color: #268a0f;
+}
+.pink-text {
+	color: #bd1164;
+}
+.offering-services-text {
+        position: absolute;
+    top: 592px;
+    font-size: 25px;
+    font-weight: bold;
+    left: 35px;
+    color: white;
+    background-color: #101038;
+    padding: 11px;
+}
+.contact-email {
+    position: absolute;
+    top: 653px;
+    font-size: 25px;
+    font-weight: bold;
+    left: 194px;
+    color: white;
+    background-color: green;
+    padding: 11px;
+}
+.contact-text {
+	position: absolute;
+    top: 740px;
+    font-size: 25px;
+    font-weight: bold;
+    left: 80px;
+    color: white;
+}
+.info-text {
+	position: absolute;
+    font-size: 18px;
+    font-weight: bold;
+    color: #101038;
+}
+.info-text-first {
+    top: 130px;
+    left: 60px;
+}
+.info-text-second {
+	top: 440px;
+    left: 60px;
+}
+.dnyandeep-logo {
+	position: absolute;
+	top: 110px;
+    left: 920px;
+}
+.info-image {
+	position: absolute;
+	top: 260px;
+    left: 60px;
+}
+.info-image img {
+	height: 150px;
+}
